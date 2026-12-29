@@ -11,6 +11,7 @@ import csv
 import html
 import io
 import json
+import math
 import re
 import tarfile
 import urllib.request
@@ -125,7 +126,8 @@ def from_wade(body: str) -> tuple[list[dict], list[dict]]:
 
 
 def gpas(rows: list[dict], key: list[str]) -> list[dict]:
-    """The average GPA of each group of rows, by `key`. Stops if a class the University withholds is in the source."""
+    """The average GPA of each group of rows, by `key`. Stops if a class the University withholds is in the source.
+    fsum, because sum() rounds differently from Python 3.12 on."""
     groups: dict[tuple, dict[str, int]] = defaultdict(lambda: defaultdict(int))
     title = {}
     for r in rows:
@@ -142,7 +144,7 @@ def gpas(rows: list[dict], key: list[str]) -> list[dict]:
         graded = sum(n[g] for g in POINTS)
         pct = {f"pct_{x}": round(100 * sum(n[g] for g in POINTS if g[0] == x.upper()) / graded, 1) for x in "abc"}
         out.append({"subject": k[0], "number": k[1], "title": title[k], **({"professor": k[2]} if len(k) > 2 else {}),
-                    "gpa": f"{sum(POINTS[g] * n[g] for g in POINTS) / graded:.2f}", "students": graded + n["W"], **pct,
+                    "gpa": f"{math.fsum(POINTS[g] * n[g] for g in POINTS) / graded:.2f}", "students": graded + n["W"], **pct,
                     "pct_d_or_f": round(100 * sum(n[g] for g in POINTS if g[0] in "DF") / graded, 1),
                     "pct_w": round(100 * n["W"] / (graded + n["W"]), 1)})
     return out
