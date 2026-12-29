@@ -1,0 +1,1357 @@
+# Civil Engineering, BS (The Grainger College of Engineering), 2026-2027 Academic Catalog.
+# Checked by hand on 2026-12-29 against pages 186-194 of the catalog's own PDF of the same year (data#21): the import of the
+# web page had lost the names of the primary and secondary fields. All 84 course lists under them are the same in both.
+# Rules the schema can't express stay as tick boxes in the catalog's own words. It has no generated date, so
+# pipeline/catalog_import.py won't overwrite it. Schema: docs/DEGREE-DATA.md.
+id: civil-engineering-bs
+program: Civil Engineering, BS
+college: The Grainger College of Engineering
+catalog_year: 2026-2027
+source: https://catalog.illinois.edu/undergraduate/engineering/civil-engineering-bs/
+read_on: '2026-12-29'
+total_hours: 128
+notes:
+- 'Minimum hours required for graduation: 128 hours.'
+- Minimum of 40 hours of upper-division coursework, generally at the 300- or 400-level.
+double_counting:
+- allow: false
+  within: cultural-studies
+  quote: These courses may fulfill other curricular requirements, but no single course can fulfill multiple Cultural Studies
+    categories.
+  source: https://gened.illinois.edu/requirements/
+- allow: true
+  between:
+  - cultural-studies
+  - gened
+  quote: These courses may fulfill other curricular requirements
+  source: https://gened.illinois.edu/requirements/
+- allow: true
+  between:
+  - gened
+  - gened
+  approved_for:
+  - ACP
+  - QR2
+  quote: Individual courses will be approved to satisfy only one General Education requirement except as follows. Exceptions
+    are the Advanced Composition, Quantitative Reasoning II, and the Cultural Studies requirements.
+  source: https://gened.illinois.edu/faculty-staff/details-criteria/
+- allow: true
+  between:
+  - program
+  - gened
+  quote: Some Gen Ed requirements may be met by courses required and/or electives in the program.
+  source: https://catalog.illinois.edu/undergraduate/engineering/civil-engineering-bs/
+- allow: true
+  between:
+  - technical-required
+  - technical-hours
+  quote: Select remaining courses to fulfill this requirement from the list below
+  source: https://catalog.illinois.edu/undergraduate/engineering/civil-engineering-bs/
+- allow: false
+  within: transportation-technical
+  quote: Select 1 course from each of the 3 Areas below and 1 course from the recommended list
+  source: https://catalog.illinois.edu/undergraduate/engineering/civil-engineering-bs/
+course_map:
+  url: https://grainger.illinois.edu/academics/undergraduate/majors-and-minors/cee-map/
+  label: dynamic and static curricular maps
+groups:
+- id: comp1
+  name: Composition I
+  section: General Education
+  kind: gened
+  rule: n_of
+  n: 1
+  courses:
+  - RHET 105
+  - RHET 101 + RHET 102
+  - CMN 111 + CMN 112
+  - ESL 115
+  - ESL 111 + ESL 112
+  source: https://catalog.illinois.edu/general-information/degree-general-education-requirements/
+- id: acp
+  name: Advanced Composition
+  section: General Education
+  kind: gened
+  rule: hours
+  hours: 3
+  from:
+  - gened:ACP
+- id: hum
+  name: Humanities & the Arts (6 hours)
+  section: General Education
+  kind: gened
+  rule: hours
+  hours: 6
+  from:
+  - gened:HP
+  - gened:LA
+- id: nat
+  name: Natural Sciences & Technology (6 hours)
+  section: General Education
+  kind: gened
+  rule: hours
+  hours: 6
+  from:
+  - gened:LS
+  - gened:PS
+  notes:
+  - fulfilled by CHEM 102, CHEM 104, PHYS 211, PHYS 212
+- id: sbs
+  name: Social & Behavioral Sciences (6 hours)
+  section: General Education
+  kind: gened
+  rule: hours
+  hours: 6
+  from:
+  - gened:SS
+  - gened:BSC
+  notes:
+  - fulfilled by ECON 102 or ECON 103 and any other course approved as Social & Behavioral Sciences
+- id: cs-nw
+  name: 'Cultural Studies: Non-Western Cultures (1 course)'
+  section: General Education
+  kind: gened
+  rule: n_of
+  n: 1
+  from:
+  - gened:NW
+  exclusive: cultural-studies
+- id: cs-us
+  name: 'Cultural Studies: US Minority Cultures (1 course)'
+  section: General Education
+  kind: gened
+  rule: n_of
+  n: 1
+  from:
+  - gened:US
+  exclusive: cultural-studies
+- id: cs-wcc
+  name: 'Cultural Studies: Western/Comparative Cultures (1 course)'
+  section: General Education
+  kind: gened
+  rule: n_of
+  n: 1
+  from:
+  - gened:WCC
+  exclusive: cultural-studies
+- id: qr
+  name: Quantitative Reasoning (2 courses, at least one course must be Quantitative Reasoning I)
+  section: General Education
+  kind: gened
+  rule: n_of
+  n: 2
+  from:
+  - gened:QR1
+  - gened:QR2
+  min_from:
+    gened:QR1: 1
+  notes:
+  - fulfilled by CS 101, MATH 220 or MATH 221; MATH 231, MATH 241, PHYS 211, PHYS 212
+- id: language
+  name: Language other than English
+  section: General Education
+  kind: gened
+  rule: manual
+  notes:
+  - Language Requirement (Completion of the third semester or equivalent of a language other than English is required)
+  source: https://catalog.illinois.edu/general-information/degree-general-education-requirements/
+- name: Orientation and Professional Development
+  section: Orientation and Professional Development
+  rule: all
+  courses:
+  - CEE 190
+  - CEE 495
+  - - ENG 100
+    - ENG 300
+  id: orientation-and-professional-development-11
+  notes:
+  - ENG 100 Grainger Engineering Orientation Seminar (External transfer students take ENG 300.)
+- name: Introductory Economics Elective
+  section: Introductory Economics Elective
+  rule: all
+  courses:
+  - - ECON 102
+    - ECON 103
+  id: introductory-economics-elective-12
+- name: Foundational Mathematics and Science
+  section: Foundational Mathematics and Science
+  rule: all
+  courses:
+  - CHEM 102
+  - CHEM 103
+  - CHEM 104
+  - CHEM 105
+  - - MATH 221
+    - MATH 220
+  - MATH 231
+  - MATH 241
+  - - MATH 257
+    - MATH 225
+    - MATH 415
+  - MATH 285
+  - PHYS 211
+  - PHYS 212
+  - PHYS 213
+  id: foundational-mathematics-and-science-13
+  notes:
+  - MATH 221 Calculus I (MATH 220 may be substituted. MATH 220 is appropriate for students with no background in calculus.
+    4 of 5 credit hours count towards degree.)
+  - MATH 257 Linear Algebra with Computational Applications (MATH 225 or MATH 415 may be substituted.)
+- name: Civil Engineering Technical Core
+  section: Civil Engineering Technical Core
+  rule: all
+  courses:
+  - CEE 201
+  - CEE 202
+  - CS 101
+  - SE 101
+  - TAM 211
+  - TAM 212
+  - TAM 251
+  - - TAM 335
+    - CEE 331
+  id: civil-engineering-technical-core-14
+- name: Civil Engineering Primary and Secondary Fields
+  section: Civil Engineering Primary and Secondary Fields
+  rule: manual
+  notes:
+  - Students choose a primary and a secondary field of study, of which there are seven traditional areas of study and three
+    interdisciplinary programs to choose from. The particular primary and secondary field selections shape the selection of
+    science electives, civil engineering core courses and advanced technical electives. The specific choices of courses in
+    this category are made through the submission of a Plan of Study, which is subject to approval by the faculty Program
+    Review Committee. Instead of choosing separate primary and secondary field options as listed below, students could select
+    to pursue the General Civil Engineering Option. The General Civil Engineering Option offers a broader coverage of Civil
+    Engineering topical areas. This option can be found below the Secondary Field list.
+  - Primary Field. Students choose 1 primary field, in which they must take 1 science elective course (3-4 hours), 15-16 hours
+    of 300 level Civil Engineering Core Courses from departmentally approved list, and 12-13 hours of 400 level Advanced Technical
+    Electives from departmentally approved list.
+  - Secondary Field. Students choose 1 secondary field that is different from but complements and adds breadth to their primary
+    field selection. This should be done in consultation with academic advisor. See list of classes for each area of study
+    below.
+  id: civil-engineering-primary-and-secondary-15
+- id: construction-engineering-and-management-primary-1
+  name: Construction Engineering and Management Primary
+  section: 'Primary Field: Science Electives'
+  rule: n_of
+  n: 1
+  courses:
+  - ATMS 120
+  - ATMS 303
+  - ECE 205
+  - FIN 221
+  - GEOL 107
+  - GEOL 118
+  - GEOL 333
+  - GEOL 380
+  - ME 200
+  - NPRE 201
+  - SE 400
+  - STAT 420
+  - UP 205
+  notes:
+  - 'Science Electives - Select 1 course from list below:'
+- id: construction-engineering-and-management-primary-2
+  name: Construction Engineering and Management Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: all
+  courses:
+  - CEE 300
+  - CEE 320
+  - CEE 360
+  - CEE 380
+  notes:
+  - 'Required courses:'
+- id: construction-engineering-and-management-primary-3
+  name: Construction Engineering and Management Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: n_of
+  n: 1
+  courses:
+  - CEE 310
+  - CEE 330
+  - CEE 340
+  - CEE 350
+  notes:
+  - 'Select 1 course from list below:'
+- id: construction-engineering-and-management-primary-4
+  name: Construction Engineering and Management Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: all
+  exclusive: technical-required
+  courses:
+  - CEE 420
+  - CEE 421
+  - CEE 422
+  notes:
+  - 'Required courses:'
+  - CEE 421 Construction Planning (Required Integrated Design Course)
+- id: construction-engineering-and-management-primary-5
+  name: Construction Engineering and Management Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: hours
+  hours: 12
+  exclusive: technical-hours
+  courses:
+  - CEE 420
+  - CEE 421
+  - CEE 422
+  - CEE 401
+  - CEE 461
+  - CEE 498
+  notes:
+  - 'Select remaining courses to fulfill this requirement from the list below:'
+  - CEE 498 Special Topics (As approved)
+  - CEE 498 Special Topics (Construction Equipment Methods)
+  - 12-13 hours of 400 level Advanced Technical Electives from departmentally approved list
+- id: construction-materials-engineering-primary-1
+  name: Construction Materials Engineering Primary
+  section: 'Primary Field: Science Electives'
+  rule: n_of
+  n: 1
+  courses:
+  - GEOL 107
+  - MSE 201
+  notes:
+  - 'Science Electives - Select 1 course from list below:'
+- id: construction-materials-engineering-primary-2
+  name: Construction Materials Engineering Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: all
+  courses:
+  - CEE 300
+  - CEE 310
+  - CEE 360
+  notes:
+  - 'Required courses:'
+- id: construction-materials-engineering-primary-3
+  name: Construction Materials Engineering Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: n_of
+  n: 2
+  courses:
+  - CEE 320
+  - CEE 330
+  - CEE 340
+  - CEE 350
+  - CEE 380
+  notes:
+  - 'Select 2 courses from list below:'
+- id: construction-materials-engineering-primary-4
+  name: Construction Materials Engineering Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: all
+  exclusive: technical-required
+  courses:
+  - CEE 401
+  - CEE 405
+  notes:
+  - 'Required courses:'
+  - CEE 401 Concrete Properties & 3D Print (Required Integrated Design Course)
+- id: construction-materials-engineering-primary-5
+  name: Construction Materials Engineering Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: hours
+  hours: 12
+  exclusive: technical-hours
+  courses:
+  - CEE 401
+  - CEE 405
+  - CEE 406
+  - CEE 460
+  - CEE 461
+  - CEE 469
+  - CEE 483
+  - ME 430
+  - MSE 401
+  - MSE 402
+  - MSE 406
+  - MSE 450
+  - TAM 428
+  notes:
+  - 'Select remaining courses to fulfill this requirement from the list below:'
+  - 12-13 hours of 400 level Advanced Technical Electives from departmentally approved list
+- id: environmental-engineering-primary-1
+  name: Environmental Engineering Primary
+  section: 'Primary Field: Science Electives'
+  rule: n_of
+  n: 1
+  courses:
+  - CHEM 232
+  - CS 357
+  - GEOL 107
+  - MCB 300
+  - ME 200
+  - MSE 401
+  - STAT 420
+  notes:
+  - 'Science Electives - Select 1 course from list below:'
+- id: environmental-engineering-primary-2
+  name: Environmental Engineering Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: all
+  courses:
+  - CEE 330
+  notes:
+  - 'Required course:'
+- id: environmental-engineering-primary-3
+  name: Environmental Engineering Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: n_of
+  n: 4
+  courses:
+  - CEE 300
+  - CEE 310
+  - CEE 320
+  - CEE 340
+  - CEE 350
+  - CEE 360
+  - CEE 380
+  notes:
+  - 'Select 4 courses from list below:'
+- id: environmental-engineering-primary-4
+  name: Environmental Engineering Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 1
+  courses:
+  - CEE 437
+  - CEE 440
+  - CEE 441
+  notes:
+  - 'Select 1 course from list below:'
+- id: environmental-engineering-primary-5
+  name: Environmental Engineering Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: manual
+  courses:
+  - CEE 434
+  - CEE 435
+  - CEE 438
+  - CEE 442
+  - CEE 443
+  - CEE 444
+  - CEE 447
+  - CEE 449
+  - CEE 452
+  - CEE 453
+  - CEE 457
+  - CEE 493
+  notes:
+  - 'Select remaining courses to fulfill this requirement from the list below:'
+  - CEE 449 Environmental Engineering Lab (Required Integrated Design Course)
+- id: geotechnical-engineering-primary-1
+  name: Geotechnical Engineering Primary
+  section: 'Primary Field: Science Electives'
+  rule: all
+  courses:
+  - GEOL 107
+  notes:
+  - 'Science Elective required course:'
+- id: geotechnical-engineering-primary-2
+  name: Geotechnical Engineering Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: all
+  courses:
+  - CEE 360
+  - CEE 380
+  notes:
+  - 'Required courses:'
+- id: geotechnical-engineering-primary-3
+  name: Geotechnical Engineering Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: n_of
+  n: 3
+  courses:
+  - CEE 300
+  - CEE 310
+  - CEE 320
+  - CEE 330
+  - CEE 340
+  - CEE 350
+  notes:
+  - 'Select 3 courses from the list below:'
+- id: geotechnical-engineering-primary-4
+  name: Geotechnical Engineering Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: all
+  exclusive: technical-required
+  courses:
+  - CEE 483
+  - CEE 484
+  notes:
+  - 'Required courses:'
+  - CEE 484 Applied Soil Mechanics (Required Integrated Design Course)
+- id: geotechnical-engineering-primary-5
+  name: Geotechnical Engineering Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: hours
+  hours: 12
+  exclusive: technical-hours
+  courses:
+  - CEE 483
+  - CEE 484
+  - CEE 457
+  - CEE 460
+  - CEE 461
+  - CEE 463
+  - CEE 498
+  notes:
+  - 'Select remaining courses to fulfill this requirement from the list below:'
+  - CEE 498 Special Topics (As approved)
+  - 12-13 hours of 400 level Advanced Technical Electives from departmentally approved list
+- id: structural-engineering-primary-1
+  name: Structural Engineering Primary
+  section: 'Primary Field: Science Electives'
+  rule: n_of
+  n: 1
+  courses:
+  - CS 357
+  - ECE 205
+  - GEOL 107
+  - GEOL 118
+  - ME 200
+  notes:
+  - 'Science Electives - Select 1 course from list below:'
+- id: structural-engineering-primary-2
+  name: Structural Engineering Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: all
+  courses:
+  - CEE 300
+  - CEE 360
+  - CEE 380
+  notes:
+  - 'Required courses:'
+- id: structural-engineering-primary-3
+  name: Structural Engineering Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: n_of
+  n: 2
+  courses:
+  - CEE 310
+  - CEE 320
+  - CEE 330
+  - CEE 340
+  - CEE 350
+  notes:
+  - 'Select 2 courses from list below:'
+- id: structural-engineering-primary-4
+  name: Structural Engineering Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: all
+  exclusive: technical-required
+  courses:
+  - CEE 460
+  - CEE 461
+  - CEE 465
+  - CEE 470
+  notes:
+  - 'Required courses:'
+  - CEE 465 Design of Structural Systems (Required Integrated Design Course)
+- id: transportation-engineering-primary-1
+  name: Transportation Engineering Primary
+  section: 'Primary Field: Science Electives'
+  rule: n_of
+  n: 1
+  courses:
+  - CS 357
+  - ECE 205
+  - GEOL 107
+  - ME 200
+  - ME 340
+  - MSE 401
+  - SE 320
+  - STAT 420
+  notes:
+  - 'Science Electives - Select 1 course from list below:'
+- id: transportation-engineering-primary-2
+  name: Transportation Engineering Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: all
+  courses:
+  - CEE 300
+  - CEE 310
+  notes:
+  - 'Required courses:'
+- id: transportation-engineering-primary-3
+  name: Transportation Engineering Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: n_of
+  n: 3
+  courses:
+  - CEE 320
+  - CEE 330
+  - CEE 340
+  - CEE 350
+  - CEE 360
+  - CEE 380
+  notes:
+  - 'Select 3 courses from the list below:'
+- id: transportation-engineering-primary-4
+  name: Transportation Engineering Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 1
+  exclusive: transportation-technical
+  courses:
+  - CEE 405
+  - CEE 406
+  - CEE 407
+  notes:
+  - 'Advanced Technical Courses - Select 1 course from each of the 3 Areas below and 1 course from the recommended list: Area
+    1 - Facilities:'
+- id: transportation-engineering-primary-5
+  name: Transportation Engineering Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 1
+  exclusive: transportation-technical
+  courses:
+  - CEE 407
+  - CEE 415
+  - CEE 416
+  - CEE 418
+  notes:
+  - 'Area 2 - Systems:'
+  - CEE 415 Geometric Design of Roads (Required Integrated Design Course)
+- id: transportation-engineering-primary-6
+  name: Transportation Engineering Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 1
+  exclusive: transportation-technical
+  courses:
+  - CEE 408
+  - CEE 409
+  - CEE 410
+  - CEE 411
+  notes:
+  - 'Area 3 - Railroad:'
+- id: transportation-engineering-primary-7
+  name: Transportation Engineering Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 1
+  exclusive: transportation-technical
+  courses:
+  - CEE 401
+  - CEE 405
+  - CEE 406
+  - CEE 407
+  - CEE 408
+  - CEE 409
+  - CEE 410
+  - CEE 411
+  - CEE 412
+  - CEE 415
+  - CEE 416
+  - CEE 417
+  - CEE 418
+  notes:
+  - 'Advanced Technical Courses Recommended:'
+  - CEE 415 Geometric Design of Roads (Required Integrated Design Course)
+- id: water-resources-engineering-and-science-primary-1
+  name: Water Resources Engineering and Science Primary
+  section: 'Primary Field: Science Electives'
+  rule: n_of
+  n: 1
+  courses:
+  - CS 357
+  - GEOL 107
+  - ME 200
+  notes:
+  - 'Science Electives - Select 1 course from list below:'
+- id: water-resources-engineering-and-science-primary-2
+  name: Water Resources Engineering and Science Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: all
+  courses:
+  - CEE 350
+  notes:
+  - 'Required course:'
+- id: water-resources-engineering-and-science-primary-3
+  name: Water Resources Engineering and Science Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: n_of
+  n: 4
+  courses:
+  - CEE 300
+  - CEE 310
+  - CEE 320
+  - CEE 330
+  - CEE 340
+  - CEE 360
+  - CEE 380
+  notes:
+  - 'Select 4 courses from the list below:'
+- id: water-resources-engineering-and-science-primary-4
+  name: Water Resources Engineering and Science Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 1
+  exclusive: technical-required
+  courses:
+  - CEE 452
+  - CEE 453
+  notes:
+  - 'Required courses - Select 1 from list below:'
+  - CEE 453 Urban Hydrology and Hydraulics (Required Integrated Design Course)
+- id: water-resources-engineering-and-science-primary-5
+  name: Water Resources Engineering and Science Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: hours
+  hours: 12
+  exclusive: technical-hours
+  courses:
+  - CEE 452
+  - CEE 453
+  - CEE 433
+  - CEE 434
+  - CEE 437
+  - CEE 450
+  - CEE 451
+  - CEE 457
+  - CEE 458
+  - CEE 459
+  notes:
+  - 'Select remaining courses to fulfill this requirement from the list below:'
+  - 12-13 hours of 400 level Advanced Technical Electives from departmentally approved list
+- id: energy-water-environment-sustainability-primary-1
+  name: Energy-Water-Environment Sustainability Primary
+  section: 'Primary Field: Science Electives'
+  rule: n_of
+  n: 1
+  courses:
+  - ME 200
+  - CHBE 321
+  notes:
+  - 'Science Electives - Select 1 course from list below:'
+- id: energy-water-environment-sustainability-primary-2
+  name: Energy-Water-Environment Sustainability Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: all
+  courses:
+  - CEE 340
+  notes:
+  - 'Required course:'
+- id: energy-water-environment-sustainability-primary-3
+  name: Energy-Water-Environment Sustainability Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: n_of
+  n: 4
+  courses:
+  - CEE 300
+  - CEE 310
+  - CEE 320
+  - CEE 330
+  - CEE 350
+  - CEE 360
+  - CEE 380
+  notes:
+  - 'Select 4 courses from the list below:'
+- id: energy-water-environment-sustainability-primary-4
+  name: Energy-Water-Environment Sustainability Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: all
+  exclusive: technical-required
+  courses:
+  - CEE 493
+  notes:
+  - 'Required course:'
+- id: energy-water-environment-sustainability-primary-5
+  name: Energy-Water-Environment Sustainability Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: hours
+  hours: 12
+  exclusive: technical-hours
+  courses:
+  - CEE 493
+  - ABE 436
+  - CEE 433
+  - CEE 435
+  - CEE 434
+  - CEE 437
+  - CEE 441
+  - CEE 449
+  - CEE 450
+  - CEE 452
+  - CEE 453
+  - CEE 457
+  - CEE 459
+  - CEE 473
+  - CEE 492
+  - CEE 498
+  - ES 471
+  - ES 475
+  - ME 400
+  - NPRE 402
+  notes:
+  - 'Select remaining courses to fulfill this requirement from the list below:'
+  - CEE 498 Special Topics (As approved)
+  - 12-13 hours of 400 level Advanced Technical Electives from departmentally approved list
+- id: societal-risk-and-hazard-mitigation-primary-1
+  name: Societal Risk and Hazard Mitigation Primary
+  section: 'Primary Field: Science Electives'
+  rule: n_of
+  n: 1
+  courses:
+  - FIN 230
+  - GEOL 118
+  - LAW 301
+  - NRES 287
+  - STAT 420
+  notes:
+  - 'Science Electives - Select 1 course from list below:'
+- id: societal-risk-and-hazard-mitigation-primary-2
+  name: Societal Risk and Hazard Mitigation Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: all
+  courses:
+  - CEE 340
+  notes:
+  - 'Required course:'
+- id: societal-risk-and-hazard-mitigation-primary-3
+  name: Societal Risk and Hazard Mitigation Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: n_of
+  n: 4
+  courses:
+  - CEE 300
+  - CEE 310
+  - CEE 320
+  - CEE 330
+  - CEE 350
+  - CEE 360
+  - CEE 380
+  notes:
+  - 'Select 4 courses from list below:'
+- id: societal-risk-and-hazard-mitigation-primary-4
+  name: Societal Risk and Hazard Mitigation Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: all
+  exclusive: technical-required
+  courses:
+  - CEE 491
+  notes:
+  - 'Required course:'
+- id: societal-risk-and-hazard-mitigation-primary-5
+  name: Societal Risk and Hazard Mitigation Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: hours
+  hours: 12
+  exclusive: technical-hours
+  courses:
+  - CEE 491
+  - CEE 406
+  - CEE 416
+  - CEE 417
+  - CEE 437
+  - CEE 440
+  - CEE 449
+  - CEE 460
+  - CEE 461
+  - CEE 465
+  - CEE 472
+  - CEE 473
+  - IE 410
+  - NPRE 442
+  - SE 450
+  - STAT 425
+  - STAT 429
+  - STAT 430
+  - UP 438
+  notes:
+  - 'Select remaining courses to fulfill this requirement from list below:'
+  - 12-13 hours of 400 level Advanced Technical Electives from departmentally approved list
+- id: sustainable-and-resilient-infrastructure-systems-primary-1
+  name: Sustainable and Resilient Infrastructure Systems Primary
+  section: 'Primary Field: Science Electives'
+  rule: n_of
+  n: 1
+  courses:
+  - ATMS 120
+  - CS 357
+  - ENSU 300
+  - ESE 140
+  - ESE 320
+  - ESE 482
+  - FIN 221
+  - GGIS 103
+  - NPRE 201
+  - NRES 439
+  - SE 320
+  - STAT 420
+  - UP 406
+  notes:
+  - 'Science Electives - Select 1 course from list below:'
+- id: sustainable-and-resilient-infrastructure-systems-primary-2
+  name: Sustainable and Resilient Infrastructure Systems Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: all
+  courses:
+  - CEE 340
+  notes:
+  - 'Required course:'
+- id: sustainable-and-resilient-infrastructure-systems-primary-3
+  name: Sustainable and Resilient Infrastructure Systems Primary
+  section: 'Primary Field: Civil Engineering Core Courses'
+  rule: n_of
+  n: 4
+  courses:
+  - CEE 300
+  - CEE 310
+  - CEE 320
+  - CEE 330
+  - CEE 350
+  - CEE 360
+  - CEE 380
+  notes:
+  - 'Select 4 courses from list below:'
+- id: sustainable-and-resilient-infrastructure-systems-primary-4
+  name: Sustainable and Resilient Infrastructure Systems Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: all
+  exclusive: technical-required
+  courses:
+  - CEE 491
+  notes:
+  - 'Required course:'
+- id: sustainable-and-resilient-infrastructure-systems-primary-5
+  name: Sustainable and Resilient Infrastructure Systems Primary
+  section: 'Primary Field: Advanced Technical Courses'
+  rule: hours
+  hours: 12
+  exclusive: technical-hours
+  courses:
+  - CEE 491
+  - ABE 436
+  - CEE 401
+  - CEE 406
+  - CEE 408
+  - CEE 409
+  - CEE 416
+  - CEE 417
+  - CEE 418
+  - CEE 421
+  - CEE 434
+  - CEE 453
+  - CEE 458
+  - CEE 465
+  - CEE 493
+  - CEE 498
+  - MSE 489
+  - UP 466
+  - UP 480
+  notes:
+  - 'Select remaining courses to fulfill this requirement from list below:'
+  - CEE 498 Special Topics (As approved)
+  - 12-13 hours of 400 level Advanced Technical Electives from departmentally approved list
+- id: construction-engineering-and-management-secondary-1
+  name: Construction Engineering and Management Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: all
+  courses:
+  - CEE 421
+  notes:
+  - 'Required course:'
+  - Students must have taken CEE 320 to pursue this Secondary Field.
+- id: construction-engineering-and-management-secondary-2
+  name: Construction Engineering and Management Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 1
+  courses:
+  - CEE 420
+  - CEE 422
+  notes:
+  - 'Select 1 course from list below:'
+- id: construction-materials-engineering-secondary-1
+  name: Construction Materials Engineering Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 2
+  courses:
+  - CEE 401
+  - CEE 405
+  - CEE 406
+  notes:
+  - 'Select 2 courses from list below:'
+  - Students must have taken CEE 300 to pursue this Secondary Field.
+- id: environmental-engineering-secondary-1
+  name: Environmental Engineering Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: hours
+  hours: 6
+  courses:
+  - CEE 434
+  - CEE 435
+  - CEE 437
+  - CEE 438
+  - CEE 441
+  - CEE 442
+  - CEE 443
+  - CEE 444
+  - CEE 447
+  - CEE 449
+  notes:
+  - Select at least 2 courses from list below, a minimum of 6 credit hours required.
+  - Students must have taken CEE 330 to pursue this Secondary Field.
+- id: geotechnical-engineering-secondary-1
+  name: Geotechnical Engineering Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: all
+  courses:
+  - CEE 484
+  notes:
+  - 'Required course:'
+  - Students must have taken CEE 380 to pursue this Secondary Field.
+- id: geotechnical-engineering-secondary-2
+  name: Geotechnical Engineering Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 1
+  courses:
+  - CEE 483
+  - CEE 498
+  notes:
+  - 'Select 1 course from list below:'
+  - CEE 498 Special Topics (As approved)
+- id: structural-engineering-secondary-1
+  name: Structural Engineering Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: all
+  courses:
+  - CEE 460
+  - CEE 461
+  notes:
+  - 'Required courses:'
+  - Students must have taken CEE 360 to pursue this Secondary Field.
+- id: transportation-engineering-secondary-1
+  name: Transportation Engineering Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 2
+  courses:
+  - - CEE 405
+    - CEE 406
+    - CEE 407
+  - - CEE 407
+    - CEE 415
+    - CEE 416
+    - CEE 418
+  - - CEE 408
+    - CEE 409
+    - CEE 410
+    - CEE 411
+    - CEE 412
+  notes:
+  - 'Select 2 courses, each from a different Area listed below:'
+  - Students must have taken CEE 310 to pursue this Secondary Field.
+  - 'Area 1 - Facilities: CEE 405, CEE 406, CEE 407'
+  - 'Area 2 - Systems: CEE 407, CEE 415, CEE 416, CEE 418'
+  - 'Area 3 - Railroad: CEE 408, CEE 409, CEE 410, CEE 411, CEE 412'
+- id: water-resources-engineering-and-science-secondary-1
+  name: Water Resources Engineering and Science Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 2
+  courses:
+  - CEE 433
+  - CEE 450
+  - CEE 451
+  - CEE 452
+  - CEE 453
+  - CEE 457
+  - CEE 458
+  - CEE 459
+  notes:
+  - 'Select 2 courses from list below:'
+  - Students must have taken CEE 350 to pursue this Secondary Field.
+- id: energy-water-environment-sustainability-secondary-1
+  name: Energy-Water-Environment Sustainability Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: all
+  courses:
+  - CEE 493
+  notes:
+  - 'Required course:'
+  - Students must have taken CEE 340 to pursue this Secondary Field.
+- id: energy-water-environment-sustainability-secondary-2
+  name: Energy-Water-Environment Sustainability Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 1
+  courses:
+  - ABE 436
+  - CEE 433
+  - CEE 434
+  - CEE 435
+  - CEE 437
+  - CEE 441
+  - CEE 449
+  - CEE 450
+  - CEE 452
+  - CEE 453
+  - CEE 457
+  - CEE 459
+  - CEE 473
+  - CEE 492
+  - CEE 498
+  - ES 475
+  - ME 400
+  - NPRE 402
+  notes:
+  - 'Select 1 course from list below:'
+  - CEE 498 Special Topics (As approved)
+- id: societal-risk-and-hazard-mitigation-secondary-1
+  name: Societal Risk and Hazard Mitigation Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: all
+  courses:
+  - CEE 491
+  notes:
+  - 'Required course:'
+- id: societal-risk-and-hazard-mitigation-secondary-2
+  name: Societal Risk and Hazard Mitigation Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 1
+  courses:
+  - CEE 406
+  - CEE 416
+  - CEE 417
+  - CEE 437
+  - CEE 440
+  - CEE 449
+  - CEE 460
+  - CEE 461
+  - CEE 465
+  - CEE 472
+  - CEE 473
+  - IE 410
+  - NPRE 442
+  - SE 450
+  - STAT 425
+  - STAT 429
+  - STAT 430
+  - UP 438
+  notes:
+  - 'Select 1 course from the list below:'
+- id: sustainable-and-resilient-infrastructure-systems-secondary-1
+  name: Sustainable and Resilient Infrastructure Systems Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: all
+  courses:
+  - CEE 491
+  notes:
+  - 'Required course:'
+  - Students must have taken CEE 340 to pursue this Secondary Field.
+- id: sustainable-and-resilient-infrastructure-systems-secondary-2
+  name: Sustainable and Resilient Infrastructure Systems Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 1
+  courses:
+  - ABE 436
+  - CEE 401
+  - CEE 406
+  - CEE 408
+  - CEE 409
+  - CEE 416
+  - CEE 417
+  - CEE 418
+  - CEE 421
+  - CEE 434
+  - CEE 453
+  - CEE 458
+  - CEE 465
+  - CEE 493
+  - CEE 498
+  - MSE 489
+  - UP 466
+  - UP 480
+  notes:
+  - 'Select 1 course from the list below:'
+  - CEE 498 Special Topics (As approved)
+- id: global-context-secondary-1
+  name: Global Context Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 1
+  courses:
+  - ACE 451
+  - ATMS 421
+  - CEE 438
+  - CEE 441
+  - CEE 447
+  - CEE 450
+  - ECON 420
+  notes:
+  - 'Select 1 course from the Global Issues list below:'
+  - Students must have taken CEE 340 and either CEE 330 or CEE 350 to pursue this Secondary Field.
+- id: global-context-secondary-2
+  name: Global Context Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 1
+  courses:
+  - CEE 408
+  - CEE 417
+  - CEE 437
+  - CEE 449
+  - CEE 465
+  notes:
+  - 'Select 1 course from the CEE Global Design list below:'
+- id: cee-multidisciplinary-secondary-1
+  name: CEE Multidisciplinary Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: manual
+  notes:
+  - 'Science Electives Recommended: Any recommended science electives from existing CEE Primary and Secondary listed above.
+    Civil Engineering Core Courses Recommended: Core courses relevant to the student''s interests. Advanced Technical Courses:
+    Students must work with CEE Academic Advisors to select courses.'
+- id: atmospheric-science-secondary-1
+  name: Atmospheric Science Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 2
+  courses:
+  - ATMS 302
+  - ATMS 410
+  - ATMS 411
+  - ATMS 421
+  - CEE 441
+  - CEE 447
+  notes:
+  - 'Select 2 courses from list below:'
+  - Students must have taken CEE 330 to pursue this Secondary Field.
+- id: chemical-engineering-secondary-1
+  name: Chemical Engineering Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 2
+  courses:
+  - CHBE 321
+  - CHBE 421
+  - CHBE 422
+  - CHBE 424
+  notes:
+  - 'Select 2 courses from list below:'
+  - Students must have taken CEE 330 and CEE 350 to pursue this Secondary Field.
+- id: chemistry-secondary-1
+  name: Chemistry Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: hours
+  hours: 6
+  courses:
+  - CHEM 232
+  - CHEM 315
+  - CHEM 332
+  - CHEM 420
+  - CHEM 440
+  notes:
+  - Select at least 2 courses from list below, a minimum of 6 credit hours required.
+  - Students must have taken CEE 330 to pursue this Secondary Field.
+- id: microbiology-secondary-1
+  name: Microbiology Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 2
+  courses:
+  - CEE 444
+  - MCB 301
+  - MCB 431
+  - MCB 450
+  notes:
+  - 'Select 2 courses from list below:'
+  - Students must have taken CEE 330 to pursue this Secondary Field.
+- id: toxicology-secondary-1
+  name: Toxicology Secondary
+  section: 'Secondary Field: Advanced Technical Courses'
+  rule: n_of
+  n: 2
+  courses:
+  - CHEM 332
+  - ENVS 480
+  - MCB 450
+  notes:
+  - 'Select 2 courses from list below:'
+  - Students must have taken CEE 330 to pursue this Secondary Field.
+- id: the-general-civil-engineering-option-1
+  name: The General Civil Engineering Option Track
+  section: 'General Civil Engineering Option: Science Electives'
+  rule: n_of
+  n: 1
+  courses:
+  - GEOL 107
+  - CHEM 232
+  - ME 200
+  - STAT 420
+  notes:
+  - 'Science Electives - Select 1 course from list below:'
+  - The catalog's heading is "The General Civil Engineering Option"; it is named a track here so the checklist can offer it
+    instead of a primary and a secondary field.
+- id: the-general-civil-engineering-option-2
+  name: The General Civil Engineering Option Track
+  section: 'General Civil Engineering Option: Civil Engineering Core Courses'
+  rule: n_of
+  n: 7
+  courses:
+  - CEE 300
+  - CEE 310
+  - CEE 320
+  - CEE 330
+  - CEE 340
+  - CEE 350
+  - CEE 360
+  - CEE 380
+  notes:
+  - 'Select 7 courses from list below:'
+- id: the-general-civil-engineering-option-3
+  name: The General Civil Engineering Option Track
+  section: 'General Civil Engineering Option: Advanced Technical Courses'
+  rule: manual
+  courses:
+  - CEE 420
+  - CEE 421
+  - CEE 422
+  - CEE 437
+  - CEE 440
+  - CEE 441
+  - CEE 483
+  - CEE 484
+  - CEE 401
+  - CEE 460
+  - CEE 461
+  - CEE 405
+  - CEE 406
+  - CEE 407
+  - CEE 408
+  - CEE 409
+  - CEE 410
+  - CEE 411
+  - CEE 412
+  - CEE 415
+  - CEE 416
+  - CEE 417
+  - CEE 418
+  - CEE 451
+  - CEE 453
+  notes:
+  - 'Select 4 courses from Areas below, following either of these two options: Option I: Pick no more than 1 course from each
+    area below. Option II: Pick 2 courses from 1 area and no more than 1 course from each of the remaining areas.'
+  - 'Construction: CEE 420, CEE 421, CEE 422'
+  - 'Environmental: CEE 437, CEE 440, CEE 441'
+  - 'Geotechnical: CEE 483, CEE 484'
+  - 'Materials: CEE 401'
+  - 'Structures: CEE 460, CEE 461'
+  - 'Transportation: CEE 405, CEE 406, CEE 407, CEE 408, CEE 409, CEE 410, CEE 411, CEE 412, CEE 415, CEE 416, CEE 417, CEE
+    418'
+  - 'Water Resources: CEE 451, CEE 453'
+- name: Free Electives
+  section: Free Electives
+  rule: manual
+  notes:
+  - Additional course work, subject to the Grainger College of Engineering restrictions to Free Electives, so that there are
+    at least 128 credit hours earned toward the degree.
+  id: free-electives-117

@@ -1,0 +1,151 @@
+﻿subject,number,title,gpa,students,pct_a,pct_b,pct_c,pct_d_or_f,pct_w
+ACCY,200,Fundamentals of Accounting,3.94,41,97.6,2.4,0.0,0.0,0.0
+ACCY,202,Accounting and Accountancy II,3.40,27,59.3,25.9,14.8,0.0,0.0
+ACCY,501,Accounting Analysis I,3.33,50,44.0,42.0,14.0,0.0,0.0
+ACCY,516,Ethics,3.69,27,85.2,11.1,0.0,3.7,0.0
+ACCY,550,Multistate Taxation,3.95,65,96.9,3.1,0.0,0.0,0.0
+ACCY,593,Adv Accy Theory & Practice,3.42,48,58.3,37.5,2.1,2.1,0.0
+ADV,175,Intro to Multicultural Adverti,3.58,29,69.0,24.1,6.9,0.0,0.0
+ADV,281,Advertising Research Methods,3.30,30,63.3,16.7,13.3,6.7,0.0
+ADV,480,Social Media Analytics,3.27,27,74.1,11.1,0.0,14.8,0.0
+AE,402,Orbital Mechanics,3.85,26,88.5,11.5,0.0,0.0,0.0
+ANTH,103,Anthro in a Changing World,3.49,94,70.2,18.1,6.4,5.3,0.0
+ANTH,180,The Archaeology of Death,3.51,23,69.6,17.4,8.7,4.3,0.0
+ANTH,246,Forensic Science,3.10,28,57.1,17.9,10.7,14.3,0.0
+ARTH,299,History Comic & Sequential Art,3.67,23,87.0,4.3,0.0,8.7,0.0
+ASRM,450,Statistical Modeling in R,3.24,22,63.6,18.2,9.1,9.1,0.0
+ASRM,451,Basics of Statistical Learning,3.63,45,80.0,15.6,2.2,2.2,0.0
+ASTR,330,Extraterrestrial Life,3.25,25,52.0,36.0,4.0,8.0,0.0
+ATMS,120,Severe and Hazardous Weather,3.31,45,50.0,40.9,2.3,6.8,2.2
+BADM,275,Intro to Op & Supply Chain Mgt,3.82,74,86.5,9.5,4.1,0.0,0.0
+BADM,300,The Legal Environment of Bus,3.91,139,95.0,2.9,1.4,0.7,0.0
+BADM,310,Mgmt and Organizational Beh,3.84,172,93.0,2.3,2.3,2.3,0.0
+BADM,311,Leading Individuals and Teams,3.80,41,90.2,4.9,2.4,2.4,0.0
+BADM,320,Principles of Marketing,3.64,176,76.6,15.4,4.0,4.0,0.6
+BADM,544,Strategic Management,3.87,1237,92.0,6.6,0.5,0.9,0.2
+BADM,567,Operations Management,3.95,1249,96.7,3.0,0.0,0.3,0.1
+BADM,588,Business Practice Immersion,3.89,37,88.9,11.1,0.0,0.0,2.7
+BADM,590,Corporate & Commercial Law,3.91,93,93.5,5.4,1.1,0.0,0.0
+CEE,469,Wood Structures,3.74,24,79.2,20.8,0.0,0.0,0.0
+CHEM,102,General Chemistry I,2.80,62,35.0,25.0,28.3,11.7,3.2
+CHEM,104,General Chemistry II,2.75,123,28.7,36.1,25.4,9.8,0.8
+CHEM,232,Elementary Organic Chemistry I,2.19,87,11.5,27.6,35.6,25.3,0.0
+CHEM,332,Elementary Organic Chem II,2.92,45,36.4,31.8,27.3,4.5,2.2
+CHEM,360,Chemistry of the Environment,3.61,68,60.3,39.7,0.0,0.0,0.0
+CI,446,Culture in the Classroom,3.91,25,92.0,8.0,0.0,0.0,0.0
+CI,468,Children's Lit for EC Edu,3.88,24,87.5,12.5,0.0,0.0,0.0
+CI,501,Curr Dev for the 21st Century,3.90,38,92.1,7.9,0.0,0.0,0.0
+CLCV,115,Mythology of Greece and Rome,3.44,26,65.4,19.2,15.4,0.0,0.0
+CMN,102,Introduction to Communication,3.71,23,73.9,21.7,4.3,0.0,0.0
+CMN,336,Communicating in Families,3.74,23,78.3,21.7,0.0,0.0,0.0
+CS,128,Intro to Computer Science II,3.54,80,77.2,8.9,7.6,6.3,1.2
+CS,173,Discrete Structures,3.33,72,58.3,25.0,6.9,9.7,0.0
+CS,374,Intro to Algs & Models of Comp,3.01,52,44.2,30.8,9.6,15.4,0.0
+CS,411,Database Systems,3.71,124,85.5,8.1,3.2,3.2,0.0
+CS,412,Introduction to Data Mining,3.85,68,91.0,7.5,1.5,0.0,1.5
+CS,416,Data Visualization,3.89,330,93.6,5.2,0.0,1.2,0.3
+CS,421,Progrmg Languages & Compilers,3.67,103,81.4,11.8,3.9,2.9,1.0
+CS,440,Artificial Intelligence,3.82,122,89.3,8.2,0.0,2.5,0.0
+CS,519,Scientific Visualization,3.78,304,84.8,11.9,2.6,0.7,0.3
+DANC,100,Intro to Contemporary Dance,3.68,22,77.3,13.6,9.1,0.0,0.0
+DANC,340,Dancing Black Popular Culture,3.42,22,72.7,13.6,4.5,9.1,0.0
+ECE,120,Introduction to Computing,3.27,28,57.1,21.4,17.9,3.6,0.0
+ECE,205,Electrical & Electronic Ckts,3.60,29,82.8,10.3,0.0,6.9,0.0
+ECE,210,Analog Signal Processing,2.83,54,33.3,38.9,14.8,13.0,0.0
+ECE,220,Computer Systems & Programming,3.10,36,44.4,36.1,8.3,11.1,0.0
+ECE,313,Probability with Engrg Applic,3.07,56,46.4,32.1,14.3,7.1,0.0
+ECE,340,Semiconductor Electronics,3.00,24,37.5,45.8,0.0,16.7,0.0
+ECE,385,Digital Systems Laboratory,3.35,34,58.8,26.5,8.8,5.9,0.0
+ECE,391,Computer Systems Engineering,2.91,42,31.0,42.9,14.3,11.9,0.0
+ECE,408,Applied Parallel Programming,3.23,30,48.3,34.5,13.8,3.4,3.3
+ECON,102,Microeconomic Principles,3.76,75,90.7,5.3,0.0,4.0,0.0
+ECON,103,Macroeconomic Principles,3.42,59,62.7,23.7,13.6,0.0,0.0
+ECON,203,Economic Statistics II,2.57,47,31.9,25.5,21.3,21.3,0.0
+ECON,302,Inter Microeconomic Theory,3.22,49,56.2,25.0,10.4,8.3,2.0
+ECON,415,Environmental Economics,3.30,67,50.7,38.8,7.5,3.0,0.0
+ECON,420,International Economics,2.84,32,28.1,37.5,25.0,9.4,0.0
+ECON,475,Economic Forecasting,3.57,36,75.0,13.9,8.3,2.8,0.0
+EPOL,523,Global Issues in Learning,3.93,64,93.8,6.2,0.0,0.0,0.0
+EPSY,430,Early Adolescent Development,3.80,22,77.3,22.7,0.0,0.0,0.0
+FIN,221,Corporate Finance,3.59,48,75.0,18.8,4.2,2.1,0.0
+FIN,300,Financial Markets,3.80,61,88.5,8.2,1.6,1.6,0.0
+FIN,435,Personal Wealth Management,3.14,22,54.5,27.3,4.5,13.6,0.0
+FIN,521,Advanced Corporate Finance,3.52,27,44.4,55.6,0.0,0.0,0.0
+FIN,570,Corporate Finance,3.88,810,91.5,7.5,0.0,1.0,0.2
+FIN,571,Money and Banking,3.79,981,84.7,13.5,1.3,0.5,0.1
+FSHN,101,The Science of Food,3.44,39,69.2,15.4,10.3,5.1,0.0
+FSHN,120,Contemporary Nutrition,3.72,47,78.7,14.9,6.4,0.0,0.0
+FSHN,595,Advanced Food Processing,3.98,28,96.4,3.6,0.0,0.0,0.0
+GGIS,407,CyberGIS & Geospatial Data Sci,3.49,21,81.0,9.5,0.0,9.5,0.0
+GWS,378,Fairy Tales & Gender Formation,3.33,27,77.8,3.7,7.4,11.1,0.0
+HIST,100,Global History,3.16,23,56.5,26.1,8.7,8.7,0.0
+HK,154,"PA, Nutrition, and Health",3.71,26,76.9,15.4,7.7,0.0,0.0
+HK,207,Introduction to Epidemiology,3.85,50,86.0,14.0,0.0,0.0,0.0
+HK,208,Introduction to Medical Ethics,3.87,31,93.5,3.2,0.0,3.2,0.0
+HK,243,Sport & Modern Society,3.06,29,44.8,37.9,6.9,10.3,0.0
+HK,271,Health Equity in the U.S.,3.27,37,64.9,18.9,5.4,10.8,0.0
+HK,302,Disability in American Society,3.76,31,87.1,6.5,3.2,3.2,0.0
+HK,535,Applied Practice Experience,3.86,21,95.2,0.0,4.8,0.0,0.0
+IB,150,Organismal & Evolutionary Biol,2.99,54,51.9,16.7,22.2,9.3,0.0
+IS,501,Reference and Info Services,3.91,32,90.6,9.4,0.0,0.0,0.0
+IS,537,Theory & Prct of Data Cleaning,3.98,394,98.0,2.0,0.0,0.0,0.0
+IS,544,Adm Mgt of Libs Info Centers,3.83,29,93.1,3.4,0.0,3.4,0.0
+IS,571,"Literacy, Reading, and Readers",3.65,21,85.7,4.8,4.8,4.8,0.0
+JOUR,200,Introduction to Journalism,2.85,48,54.2,16.7,8.3,20.8,0.0
+LER,522,"Employ Law-Discrim, Comp, Priv",3.97,21,95.2,4.8,0.0,0.0,0.0
+LER,543,Workplace Dispute Resolution,3.90,34,94.1,5.9,0.0,0.0,0.0
+LER,545,Economics of Human Resources,3.83,33,90.9,6.1,3.0,0.0,0.0
+MACS,101,Intro to the Media,3.89,28,96.4,0.0,3.6,0.0,0.0
+MACS,356,Sex & Gender in Popular Media,2.95,30,57.1,14.3,10.7,17.9,6.7
+MATH,241,Calculus III,3.40,85,61.4,25.3,9.6,3.6,2.4
+MATH,257,Linear Algebra w Computat Appl,3.48,97,60.8,32.0,5.2,2.1,0.0
+MATH,285,Intro Differential Equations,3.31,52,58.0,22.0,14.0,6.0,3.8
+MATH,314,Intro Higher Math,3.50,26,65.4,26.9,3.8,3.8,0.0
+MATH,416,Abstract Linear Algebra,3.30,21,66.7,9.5,14.3,9.5,0.0
+MATH,417,Intro to Abstract Algebra,3.06,29,57.1,14.3,14.3,14.3,3.4
+MATH,444,Elementary Real Analysis,3.69,34,79.4,11.8,8.8,0.0,0.0
+MBA,545,Marketing in New Digital World,3.81,287,90.2,6.3,2.8,0.7,0.0
+MBA,547,Global Marketing,3.90,411,93.2,6.3,0.0,0.5,0.0
+MBA,552,Fostering Creative Thinking,3.69,612,74.5,22.2,2.8,0.5,0.0
+MBA,565,Infonomics,3.46,203,62.1,29.1,6.9,2.0,0.0
+MCB,150,Molec & Cellular Basis of Life,3.88,96,90.5,7.4,2.1,0.0,1.0
+MCB,252,"Cells, Tissues & Development",3.12,52,42.3,36.5,17.3,3.8,0.0
+MCB,317,Genetics and Genomics,3.07,42,45.0,22.5,22.5,10.0,4.8
+ME,200,Thermodynamics,3.79,25,92.0,4.0,0.0,4.0,0.0
+ME,400,Energy Conversion Systems,3.36,25,60.0,32.0,0.0,8.0,0.0
+ME,471,Finite Element Analysis,2.82,22,54.5,18.2,4.5,22.7,0.0
+MUS,132,History of Rock,3.69,84,84.5,9.5,2.4,3.6,0.0
+MUS,133,Introduction to World Music,3.68,132,82.6,10.6,4.5,2.3,0.0
+MUS,518,Music of Ireland,3.95,22,95.5,4.5,0.0,0.0,0.0
+PHYS,101,College Physics: Mech & Heat,2.97,32,54.8,6.5,22.6,16.1,3.1
+PHYS,211,University Physics: Mechanics,3.33,36,60.0,28.6,5.7,5.7,2.8
+PHYS,212,University Physics: Elec & Mag,3.29,50,64.0,16.0,12.0,8.0,0.0
+PS,100,Intro to Political Science,3.55,29,79.3,10.3,3.4,6.9,0.0
+PS,201,US Racial & Ethnic Politics,2.95,34,52.9,26.5,2.9,17.6,0.0
+PS,305,The US Supreme Court,3.46,29,72.4,13.8,6.9,6.9,0.0
+PSYC,100,Intro Psych,3.33,31,48.4,41.9,6.5,3.2,0.0
+PSYC,313,"Drugs, Brain and Behavior",2.53,41,22.5,40.0,22.5,15.0,2.4
+PSYC,355,The Attentive Mind,3.40,33,69.7,15.2,6.1,9.1,0.0
+PSYC,363,Developmental Child Psych Lab,2.89,25,56.0,16.0,12.0,16.0,0.0
+REL,110,World Religions,3.57,53,69.8,24.5,3.8,1.9,0.0
+REL,208,Cultures & Lits of South Asia,3.69,26,92.3,0.0,0.0,7.7,0.0
+RST,118,Student-Athlete Transition,3.76,24,79.2,16.7,4.2,0.0,0.0
+RST,130,Foundations of Sport Mgt,3.53,27,66.7,25.9,3.7,3.7,0.0
+RST,242,Nature and American Culture,3.12,26,50.0,23.1,19.2,7.7,0.0
+SBC,510,Messaging Strategy,3.92,25,96.0,0.0,4.0,0.0,0.0
+SHS,320,Development of Spoken Language,3.49,27,66.7,22.2,7.4,3.7,0.0
+SHS,577,Advanced Practicum in SLP,3.92,42,92.9,7.1,0.0,0.0,0.0
+SOC,100,Introduction to Sociology,3.96,49,97.9,0.0,2.1,0.0,2.0
+SOC,310,Sociology of Deviance,3.52,21,76.2,14.3,0.0,9.5,0.0
+SOCW,451,HBSE I: Human Development,3.84,77,92.2,3.9,2.6,1.3,0.0
+SOCW,501,SW Practice with Groups,3.89,22,95.5,0.0,4.5,0.0,0.0
+SOCW,502,Brief Mot Interventions SU,3.89,21,90.5,9.5,0.0,0.0,0.0
+SOCW,505,Behav and Cogn Methods for SW,3.65,23,65.2,30.4,4.3,0.0,0.0
+SOCW,522,SW Practice with Communities,3.96,30,96.7,3.3,0.0,0.0,0.0
+SPED,465,Curriculum and Methods in ECSE,3.15,24,37.5,41.7,20.8,0.0,0.0
+STAT,100,Statistics,3.01,104,28.2,51.5,15.5,4.9,1.0
+STAT,385,Statistics Programming Methods,2.06,24,18.2,31.8,9.1,40.9,8.3
+STAT,400,Statistics and Probability I,3.72,142,83.8,9.9,4.9,1.4,0.0
+STAT,425,Statistical Modeling I,2.95,37,38.9,30.6,13.9,16.7,2.7
+TAM,212,Introductory Dynamics,2.99,81,38.3,33.3,18.5,9.9,0.0
+TAM,251,Introductory Solid Mechanics,3.09,47,46.8,31.9,14.9,6.4,0.0
